@@ -1,0 +1,6 @@
+{
+  "python": "C:/path/to/pdf2zh-next-venv/python.exe",
+  "pdf2zh_server_dir": "C:/path/to/zotero-pdf2zh/server",
+  "zotero_profile": "C:/Users/YOUR_USERNAME/AppData/Roaming/Zotero/Zotero/Profiles/YOUR_PROFILE.default",
+  "zotero_url": "http://127.0.0.1:23119"
+}

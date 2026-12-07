@@ -1,0 +1,7 @@
+interface:
+  display_name: "论文翻译与 Zotero 回写"
+  short_description: "充分投入逐句精译，两轮全文审校修正，保留 PDF 排版并后台回写 Zotero"
+  default_prompt: "使用 $zotero-paper-translate，充分投入 token 通读全文并小批逐句完整精译，完成忠实度与中文连贯性两轮全文审校，修订和验收后后台挂回原 Zotero 条目。"
+
+policy:
+  allow_implicit_invocation: true

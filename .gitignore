@@ -1,0 +1,12 @@
+# 本机环境配置与凭据
+**/references/local-settings.json
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 论文、翻译任务与生成文件应放在工作区
+work/
+outputs/
